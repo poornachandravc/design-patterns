@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.designpatterns</groupId>
+        <artifactId>microservices-data-management</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>transactional-outbox</artifactId>
+    <name>Microservices :: Data management :: Transactional Outbox</name>
+    <description>Update the database and publish a message atomically by writing the message to an outbox table in the same local transaction.</description>
+
+    <properties>
+        <main.class>com.designpatterns.microservices.datamanagement.transactionaloutbox.TransactionalOutboxDemo</main.class>
+    </properties>
+</project>

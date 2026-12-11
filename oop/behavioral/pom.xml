@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.designpatterns</groupId>
+        <artifactId>oop-patterns</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>oop-behavioral</artifactId>
+    <packaging>pom</packaging>
+    <name>OOP :: Behavioral</name>
+
+    <modules>
+        <module>chain-of-responsibility</module>
+        <module>command</module>
+        <module>interpreter</module>
+        <module>iterator</module>
+        <module>mediator</module>
+        <module>memento</module>
+        <module>observer</module>
+        <module>state</module>
+        <module>strategy</module>
+        <module>template-method</module>
+        <module>visitor</module>
+    </modules>
+</project>

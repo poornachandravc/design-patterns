@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.designpatterns</groupId>
+        <artifactId>microservices-cross-cutting</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>externalized-configuration</artifactId>
+    <name>Microservices :: Cross-cutting concerns :: Externalized Configuration</name>
+    <description>Supply configuration (URLs, credentials, feature flags) to a service from its environment at run time instead of building it in.</description>
+
+    <properties>
+        <main.class>com.designpatterns.microservices.crosscutting.externalizedconfiguration.ExternalizedConfigurationDemo</main.class>
+    </properties>
+</project>

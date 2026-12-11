@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.designpatterns</groupId>
+        <artifactId>microservices-data-management</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>saga</artifactId>
+    <name>Microservices :: Data management :: Saga</name>
+    <description>Maintain data consistency across services with a sequence of local transactions, each with a compensating action, instead of one distributed transaction.</description>
+
+    <properties>
+        <main.class>com.designpatterns.microservices.datamanagement.saga.SagaDemo</main.class>
+    </properties>
+</project>

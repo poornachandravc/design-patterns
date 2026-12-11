@@ -1,0 +1,48 @@
+# Runs the service-discovery demo once as a Kubernetes Job.
+# Build the image first:  scripts/docker-build.(sh|ps1) microservices/communication/service-discovery
+# Then:                    scripts/k8s-run.(sh|ps1) microservices/communication/service-discovery
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: service-discovery-demo
+  namespace: design-patterns
+  labels:
+    app.kubernetes.io/name: service-discovery
+    app.kubernetes.io/part-of: design-patterns
+    design-patterns/area: microservices
+    design-patterns/category: communication
+spec:
+  backoffLimit: 0
+  ttlSecondsAfterFinished: 600
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: service-discovery
+        app.kubernetes.io/part-of: design-patterns
+    spec:
+      restartPolicy: Never
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+      containers:
+        - name: demo
+          image: design-patterns/service-discovery:latest
+          imagePullPolicy: IfNotPresent
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              memory: 256Mi
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: ["ALL"]
+          volumeMounts:
+            - name: tmp
+              mountPath: /tmp
+      volumes:
+        - name: tmp
+          emptyDir: {}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.designpatterns</groupId>
+        <artifactId>microservices-resilience</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>bulkhead</artifactId>
+    <name>Microservices :: Resilience :: Bulkhead</name>
+    <description>Isolate resources per dependency or workload so that one failing part cannot exhaust everything.</description>
+
+    <properties>
+        <main.class>com.designpatterns.microservices.resilience.bulkhead.BulkheadDemo</main.class>
+    </properties>
+</project>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.designpatterns</groupId>
+        <artifactId>microservices-decomposition</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>anti-corruption-layer</artifactId>
+    <name>Microservices :: Decomposition :: Anti-Corruption Layer</name>
+    <description>Put a translation layer between a service and a legacy or external system so the foreign model does not leak into yours.</description>
+
+    <properties>
+        <main.class>com.designpatterns.microservices.decomposition.anticorruptionlayer.AntiCorruptionLayerDemo</main.class>
+    </properties>
+</project>

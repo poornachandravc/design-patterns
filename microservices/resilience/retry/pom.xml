@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.designpatterns</groupId>
+        <artifactId>microservices-resilience</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>retry</artifactId>
+    <name>Microservices :: Resilience :: Retry</name>
+    <description>Automatically retry operations that fail for transient reasons, with backoff and a limit.</description>
+
+    <properties>
+        <main.class>com.designpatterns.microservices.resilience.retry.RetryDemo</main.class>
+    </properties>
+</project>

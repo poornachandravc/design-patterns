@@ -1,0 +1,48 @@
+# Runs the access-token demo once as a Kubernetes Job.
+# Build the image first:  scripts/docker-build.(sh|ps1) microservices/cross-cutting/access-token
+# Then:                    scripts/k8s-run.(sh|ps1) microservices/cross-cutting/access-token
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: access-token-demo
+  namespace: design-patterns
+  labels:
+    app.kubernetes.io/name: access-token
+    app.kubernetes.io/part-of: design-patterns
+    design-patterns/area: microservices
+    design-patterns/category: cross-cutting
+spec:
+  backoffLimit: 0
+  ttlSecondsAfterFinished: 600
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: access-token
+        app.kubernetes.io/part-of: design-patterns
+    spec:
+      restartPolicy: Never
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+      containers:
+        - name: demo
+          image: design-patterns/access-token:latest
+          imagePullPolicy: IfNotPresent
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              memory: 256Mi
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: ["ALL"]
+          volumeMounts:
+            - name: tmp
+              mountPath: /tmp
+      volumes:
+        - name: tmp
+          emptyDir: {}

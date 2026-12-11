@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.designpatterns</groupId>
+        <artifactId>oop-behavioral</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>template-method</artifactId>
+    <name>OOP :: Behavioral :: Template Method</name>
+    <description>Define the skeleton of an algorithm in a base class and let subclasses redefine some steps without changing its structure.</description>
+
+    <properties>
+        <main.class>com.designpatterns.oop.behavioral.templatemethod.TemplateMethodDemo</main.class>
+    </properties>
+</project>
